@@ -1,10 +1,13 @@
 import { Button } from "../ui/button"
 import Image from "next/image"
+import CirclesBackground from "@/components/Helper/CirclesBackground"
 
 
 const TopPage = () => {
   return (
-    <div className="w-full h-[calc(100vh-12vh)] flex justify-center flex-col ">
+    <div className="relative w-full h-[calc(100vh-12vh)] flex justify-center flex-col overflow-hidden">
+        {/* Decorative circles background */}
+        <CirclesBackground />
         <div className="w-4/5 mx-auto items-center grid grid-cols-1 lg:grid-cols-2 gap-12 mr-10">
             <div>
                 <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl text-black font-bold uppercase">
